@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CATCHING STARS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Startseite -->
+<div id="startScreen">
+    <h1>CATCHING STARS</h1>
+    <div id="startDecor">🌊🐠🐢🦀🐙🦑🐡🦈🐬🦐🐚</div>
+    <button id="playBtn">Play</button>
+    <button id="shopBtn">Shop</button>
+    <div class="starsDisplay">⭐ <span id="totalStars">0</span></div>
+</div>
+
+<!-- Shop -->
+<div id="shopScreen">
+    <h1>Shop</h1>
+    <div id="shopItems"></div>
+    <button id="backToStart">Zur Startseite</button>
+    <div id="notEnoughStars"><span id="closeMsg">×</span>Du hast noch nicht genug Sterne</div>
+</div>
+
+<!-- Spiel -->
+<div id="gameScreen">
+    <div id="gameHeader">
+        <div id="pauseBtn">Pause</div>
+        <div id="levelDisplay">Level 1</div>
+        <div id="scoreDisplay">0/0 ⭐</div>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+</div>
+
+<!-- Pause -->
+<div id="pauseScreen">
+    <div>PAUSE</div>
+    <button id="resumeBtn">Weiter</button>
+    <button id="toStartBtn">Startseite</button>
+</div>
+
+<!-- Game Over -->
+<div id="gameOverScreen">
+    <div>GAME OVER</div>
+    <button id="retryBtn">Erneut Spielen</button>
+    <button id="toStartFromGameOver">Startseite</button>
+</div>
+
+<!-- Level Complete -->
+<div id="levelCompleteScreen">
+    <div>LEVEL FERTIG</div>
+    <button id="nextLevelBtn">Level 2</button>
+</div>
+
+<!-- Sounds -->
+<audio id="plingSound" src="https://freesound.org/data/previews/341/341695_62482-lq.mp3"></audio>
+<audio id="winSound" src="https://freesound.org/data/previews/331/331912_3248244-lq.mp3"></audio>
+<audio id="bgSeaSound" src="https://freesound.org/data/previews/503/503853_10296847-lq.mp3" loop></audio>
+<audio id="crashSound" src="https://freesound.org/data/previews/458/458089_855687-lq.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
